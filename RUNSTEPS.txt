@@ -1,0 +1,199 @@
+==========================================
+DIGIRAKSHAK ANDROID - RUN STEPS
+==========================================
+
+STEP 1: OPEN PROJECT IN ANDROID STUDIO
+---------------------------------------
+1. Launch Android Studio (Hedgehog 2023.1.1 or later)
+2. Click "File" → "Open"
+3. Navigate to and select the "digirakshak-android" folder
+4. Click "OK"
+5. Wait for Gradle sync to complete (2-5 minutes first time)
+
+
+STEP 2: CONFIGURE SDK (IF NEEDED)
+-----------------------------------
+If you see "SDK location not found" error:
+
+1. Go to Android Studio → File → Settings (Preferences on Mac)
+2. Navigate to: Appearance & Behavior → System Settings → Android SDK
+3. Copy the "Android SDK Location" path
+4. Create a file named "local.properties" in the root "digirakshak-android" folder
+5. Add this line (replace with your actual path):
+   sdk.dir=C\:\\Users\\YourName\\AppData\\Local\\Android\\Sdk
+6. Sync project again (File → Sync Project with Gradle Files)
+
+
+STEP 3: BUILD THE APK
+---------------------
+Method 1: Build APK directly
+1. Click "Build" menu → "Build Bundle(s) / APK(s)" → "Build APK(s)"
+2. Wait for build to complete (1-3 minutes)
+3. When done, click "locate" in the notification
+4. APK location: app/build/outputs/apk/debug/app-debug.apk
+
+Method 2: Run on Emulator
+1. Tools → Device Manager
+2. Create a new virtual device (Android 7.0+ recommended)
+3. Click the green "Run" button (or Shift+F10)
+4. Select your device/emulator
+5. App will install and launch automatically
+
+
+STEP 4: INSTALL ON PHYSICAL DEVICE
+-----------------------------------
+Option A: Via USB (Recommended)
+1. Enable Developer Options on your Android phone:
+   - Go to Settings → About Phone
+   - Tap "Build Number" 7 times
+2. Enable USB Debugging:
+   - Settings → Developer Options → USB Debugging (ON)
+3. Connect phone to computer via USB
+4. In Android Studio, click "Run" button
+5. Select your connected device
+6. App will install automatically
+
+Option B: Transfer APK manually
+1. Build APK (Step 3, Method 1)
+2. Transfer app-debug.apk to your phone (via USB, email, or cloud)
+3. On phone: Settings → Security → Enable "Install from Unknown Sources"
+4. Open the APK file on your phone
+5. Tap "Install"
+
+
+STEP 5: GRANT PERMISSIONS
+--------------------------
+When app launches for the first time:
+
+1. SMS Permission:
+   - Dialog will appear: "Allow DigiRakshak to access SMS?"
+   - Click "Allow" or "Grant Permission"
+   - This is REQUIRED for SMS scanning
+
+2. Camera Permission (when using camera):
+   - Dialog: "Allow DigiRakshak to take pictures?"
+   - Click "Allow"
+
+3. Storage Permission (when uploading images):
+   - Dialog: "Allow DigiRakshak to access photos?"
+   - Click "Allow"
+
+
+STEP 6: USE THE APP
+-------------------
+1. Language Selection:
+   - First launch shows language selection screen
+   - Select your preferred language (11 options available)
+   - Tap "Continue"
+
+2. Dashboard:
+   - See greeting in your selected language
+   - View quick action buttons
+
+3. Scan SMS:
+   - Tap "📱 Scan SMS" button
+   - Grant SMS permission if prompted
+   - Your SMS messages will appear in a list
+   - Tap any SMS to analyze for fraud
+
+4. Take Photo:
+   - Tap "📷 Take Photo" button
+   - Grant camera permission if prompted
+   - Take photo of SMS screenshot
+   - OCR will extract text automatically
+   - Fraud analysis will run automatically
+
+5. Upload Image:
+   - Tap "📤 Upload Image" button
+   - Select image from gallery
+   - OCR will extract text
+   - Fraud analysis will run
+
+6. Paste Clipboard:
+   - Copy any text to clipboard
+   - Tap "📋 Paste from Clipboard" button
+   - Text will be analyzed for fraud
+
+7. View Results:
+   - See fraud score (0-100%)
+   - See risk level (Critical, High, Suspicious, etc.)
+   - View detected patterns
+   - Tap "Report to 1930" if fraud detected
+
+
+TROUBLESHOOTING
+---------------
+
+Problem: "Gradle sync failed"
+Solution:
+- Check internet connection
+- File → Invalidate Caches → Invalidate and Restart
+- Try again
+
+Problem: "SDK location not found"
+Solution:
+- Create local.properties file (see Step 2)
+- Add your SDK path
+
+Problem: "Cannot resolve symbol R"
+Solution:
+- Build → Clean Project
+- Build → Rebuild Project
+- Wait for build to complete
+
+Problem: "App won't install on device"
+Solution:
+- Enable Developer Options on phone
+- Enable USB Debugging
+- Check USB connection
+- Try installing APK manually
+
+Problem: "SMS not loading"
+Solution:
+- Grant SMS permission in app settings
+- Check if device has SMS messages
+- Verify Android version is 7.0+
+
+Problem: "Camera not working"
+Solution:
+- Grant camera permission
+- Check if device has camera
+- Try on physical device (emulator camera may not work)
+
+Problem: "OCR not extracting text"
+Solution:
+- Ensure image is clear and readable
+- Try taking photo again
+- Check if text is visible in image
+- Try uploading different image
+
+
+BUILD REQUIREMENTS
+------------------
+- Android Studio: Hedgehog (2023.1.1) or later
+- JDK: 17 or later
+- Android SDK: API 24+ (Android 7.0+)
+- Gradle: 8.2 (auto-downloaded)
+- Minimum Android Version: 7.0 (Nougat)
+
+
+QUICK COMMANDS
+--------------
+Build APK:          Build → Build Bundle(s) / APK(s) → Build APK(s)
+Clean Project:      Build → Clean Project
+Rebuild Project:    Build → Rebuild Project
+Run App:            Click green "Run" button or Shift+F10
+Sync Gradle:        File → Sync Project with Gradle Files
+
+
+SUPPORT
+-------
+For issues:
+1. Check Build Output window for errors
+2. Check Logcat for runtime errors
+3. Verify all permissions are granted
+4. Ensure Android version is 7.0+
+
+
+READY TO PROTECT USERS FROM FRAUD! 🛡️
+

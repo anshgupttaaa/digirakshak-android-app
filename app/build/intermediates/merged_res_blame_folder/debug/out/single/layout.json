@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_ai_assistant.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_ai_assistant.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/item_language.xml",
+        "source": "com.digirakshak.app-main-55:/layout/item_language.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_language_onboarding.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_language_onboarding.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/item_sms.xml",
+        "source": "com.digirakshak.app-main-55:/layout/item_sms.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_camera.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_camera.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/item_chat_message.xml",
+        "source": "com.digirakshak.app-main-55:/layout/item_chat_message.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_dashboard.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_community.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_community.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/item_comment.xml",
+        "source": "com.digirakshak.app-main-55:/layout/item_comment.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_help.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_help.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_splash_screen.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_splash_screen.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_main.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_emergency_contacts.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_emergency_contacts.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_settings.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_analytics.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_analytics.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/item_community_post.xml",
+        "source": "com.digirakshak.app-main-55:/layout/item_community_post.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_post_details.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_post_details.xml"
+    },
+    {
+        "merged": "com.digirakshak.app-mergeDebugResources-52:/layout/activity_fraud_result.xml",
+        "source": "com.digirakshak.app-main-55:/layout/activity_fraud_result.xml"
+    }
+]
